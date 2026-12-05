@@ -6,7 +6,7 @@ umask 077
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 INFRA_DIR="$(dirname "$SCRIPT_DIR")"
 LEARN_DIR="/opt/deckbyte-learn-api"
-BACKUP_DIR="/opt/backups"
+BACKUP_DIR="/opt/backups/deckbyte-learn"
 BACKUP_ENV="$INFRA_DIR/.env"
 TIMESTAMP=$(date +%Y%m%d_%H%M%S)
 BACKUP_FILE="deckbyte_learn_${TIMESTAMP}.sql.gz"
